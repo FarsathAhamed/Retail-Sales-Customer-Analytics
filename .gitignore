@@ -1,0 +1,13 @@
+
+.venv/
+.idea/
+__pycache__/
+*.pyc
+
+Data/
+output/cleaned_sales.csv
+output/customer_sales.csv
+output/retail_analytics.db
+
+*.xlsx.bak
+~$*
